@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FateTap - Your Mystical Insights</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="stars" id="stars"></div>
+    
+    <div class="container">
+        <h1 class="title">FateTap</h1>
+        <p class="subtitle">Discover what the universe has in store for you</p>
+        
+        <!-- Selection Screen -->
+        <div id="selection-screen" class="screen active">
+            <h2>Choose Your Reading</h2>
+            <div class="button-group">
+                <button class="choice-btn" onclick="selectReading('daily')">Daily</button>
+                <button class="choice-btn" onclick="selectReading('weekly')">Weekly</button>
+                <button class="choice-btn" onclick="selectReading('monthly')">Monthly</button>
+            </div>
+        </div>
+        
+        <!-- Card Selection Screen -->
+        <div id="card-screen" class="screen">
+            <h2 id="reading-type">Daily Reading</h2>
+            <p class="instruction">Choose a card to reveal your insight</p>
+            <div class="cards-container">
+                <div class="card" onclick="revealCard(0)">
+                    <div class="card-back">?</div>
+                </div>
+                <div class="card" onclick="revealCard(1)">
+                    <div class="card-back">?</div>
+                </div>
+                <div class="card" onclick="revealCard(2)">
+                    <div class="card-back">?</div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Result Screen -->
+        <div id="result-screen" class="screen">
+            <div class="result-layout">
+                <div class="result-content">
+                    <h2>Your Insight</h2>
+                    
+                    <div class="insight-section">
+                        <h3>💫 Life</h3>
+                        <p id="life-insight"></p>
+                    </div>
+                    
+                    <div class="insight-section">
+                        <h3>💼 Work</h3>
+                        <p id="work-insight"></p>
+                    </div>
+                    
+                    <div class="insight-section">
+                        <h3>💜 Relationships</h3>
+                        <p id="relationship-insight"></p>
+                    </div>
+                    
+                    <div class="extras">
+                        <div class="extras-title">✨ Mystical Guidance ✨</div>
+                        <div class="extra-item">
+                            <strong>🔢 Lucky Number:</strong> <span id="lucky-number"></span>
+                        </div>
+                        <div class="extra-item">
+                            <strong>⚠️ Avoid:</strong> <span id="avoid"></span>
+                        </div>
+                        <div class="extra-item">
+                            <strong>🌟 Try:</strong> <span id="try"></span>
+                        </div>
+                    </div>
+                    
+                    <button class="choice-btn" onclick="restart()">New Reading</button>
+                </div>
+                
+                <div class="gif-section">
+                    <h3 class="gif-title">🔮 Your Mystical Vision</h3>
+                    <div class="gif-container">
+                        <img id="prediction-gif" src="" alt="Your mystical prediction">
+                    </div>
+                    <p class="gif-caption">The universe speaks in mysterious ways...</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Magic Flash Animation -->
+    <div id="magic-flash" class="magic-flash"></div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
