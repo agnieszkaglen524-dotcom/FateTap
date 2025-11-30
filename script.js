@@ -141,38 +141,58 @@ const tryList = [
     "moonwalking to the bathroom"
 ];
 
-// Funny prediction GIFs from Giphy - iconic and recognizable
+// Funny prediction GIFs - using i.giphy.com for better reliability
 const predictionGifs = [
-    "https://media.giphy.com/media/3o7btPCcdNniyf0ArS/giphy.gif", // magic sparkles
-    "https://media.giphy.com/media/l0MYGb8reYCRmxEys/giphy.gif", // surprised pikachu
-    "https://media.giphy.com/media/3o6Zt481isNVuQI1l6/giphy.gif", // celebration
-    "https://media.giphy.com/media/l3q2K5jinAlChoCLS/giphy.gif", // dancing
-    "https://media.giphy.com/media/3oriO0OEd9QIDdllqo/giphy.gif", // mind blown
-    "https://media.giphy.com/media/xT0xeJpnrWC4XWblEk/giphy.gif", // yes!
-    "https://media.giphy.com/media/l0HlNQ03J5JxX6lva/giphy.gif", // crystal ball
-    "https://media.giphy.com/media/26ufdipQqU2lhNA4g/giphy.gif", // thinking
-    "https://media.giphy.com/media/3o7TKTDn976rzVgky4/giphy.gif", // confused
-    "https://media.giphy.com/media/26ufoLxIjQdmfPqJW/giphy.gif", // shocked
-    "https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif", // mysterious
-    "https://media.giphy.com/media/26xBI73gWquCBBCDe/giphy.gif", // hmm
-    "https://media.giphy.com/media/3o7TKSjRrfIPjeiVyM/giphy.gif", // excited
-    "https://media.giphy.com/media/l0HlRnAWXxn0MhKLK/giphy.gif", // magic hands
-    "https://media.giphy.com/media/3o7TKtnuHOHHUjR38Y/giphy.gif", // surprised
-    "https://media.giphy.com/media/5VKbvrjxpVJCM/giphy.gif", // Shia LaBeouf clapping
-    "https://media.giphy.com/media/3o7btPCcdNniyf0ArS/giphy.gif", // sparkles
-    "https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif", // mysterious look
-    "https://media.giphy.com/media/3o6Zt481isNVuQI1l6/giphy.gif", // party celebration
-    "https://media.giphy.com/media/xT0xeJpnrWC4XWblEk/giphy.gif", // thumbs up
-    "https://media.giphy.com/media/l3q2K5jinAlChoCLS/giphy.gif", // happy dance
-    "https://media.giphy.com/media/3oriO0OEd9QIDdllqo/giphy.gif", // explosion mind
-    "https://media.giphy.com/media/26ufdipQqU2lhNA4g/giphy.gif", // pondering
-    "https://media.giphy.com/media/3o7TKTDn976rzVgky4/giphy.gif", // confusion
-    "https://media.giphy.com/media/26ufoLxIjQdmfPqJW/giphy.gif", // shock
-    "https://media.giphy.com/media/l0HlNQ03J5JxX6lva/giphy.gif", // fortune teller
-    "https://media.giphy.com/media/26xBI73gWquCBBCDe/giphy.gif", // thinking hard
-    "https://media.giphy.com/media/3o7TKSjRrfIPjeiVyM/giphy.gif", // excitement
-    "https://media.giphy.com/media/l0HlRnAWXxn0MhKLK/giphy.gif", // magical gesture
-    "https://media.giphy.com/media/3o7TKtnuHOHHUjR38Y/giphy.gif"  // big surprise
+    "https://i.giphy.com/3o7btPCcdNniyf0ArS.gif",
+    "https://i.giphy.com/5VKbvrjxpVJCM.gif",
+    "https://i.giphy.com/l0MYt5jPR6QX5pnqM.gif",
+    "https://i.giphy.com/26xBI73gWquCBBCDe.gif",
+    "https://i.giphy.com/3o6Zt481isNVuQI1l6.gif",
+    "https://i.giphy.com/l3q2K5jinAlChoCLS.gif",
+    "https://i.giphy.com/3oriO0OEd9QIDdllqo.gif",
+    "https://i.giphy.com/xT0xeJpnrWC4XWblEk.gif",
+    "https://i.giphy.com/l0HlNQ03J5JxX6lva.gif",
+    "https://i.giphy.com/26ufdipQqU2lhNA4g.gif",
+    "https://i.giphy.com/3o7TKTDn976rzVgky4.gif",
+    "https://i.giphy.com/26ufoLxIjQdmfPqJW.gif",
+    "https://i.giphy.com/3o7TKSjRrfIPjeiVyM.gif",
+    "https://i.giphy.com/l0HlRnAWXxn0MhKLK.gif",
+    "https://i.giphy.com/3o7TKtnuHOHHUjR38Y.gif",
+    "https://i.giphy.com/xT0xeMA62E1XIlup68.gif",
+    "https://i.giphy.com/l0HlvtIPzPdt2usKs.gif",
+    "https://i.giphy.com/3o6ZtpxSZbQRRnwCKQ.gif",
+    "https://i.giphy.com/l0MYC0LajbaPoEADu.gif",
+    "https://i.giphy.com/3o7TKMt1VVNkHV2PaE.gif",
+    "https://i.giphy.com/l0HlHFRbmaZtBRhXG.gif",
+    "https://i.giphy.com/3o6Zt6ML6BklcajjsA.gif",
+    "https://i.giphy.com/26xBwdIuRJiAIqHwA.gif",
+    "https://i.giphy.com/l0HlQ7LRalQqdWfao.gif",
+    "https://i.giphy.com/3o6ZsYq8L7C8BbwsiY.gif",
+    "https://i.giphy.com/l0Iy69RBwtdmvwkIo.gif",
+    "https://i.giphy.com/3o6ZtaO9BZHcOjmErm.gif",
+    "https://i.giphy.com/l0MYEqEzwMWFCg8rm.gif",
+    "https://i.giphy.com/l0ExhcMymdL6TrZ84.gif",
+    "https://i.giphy.com/3o6Zt0hNCfak3QCqsw.gif",
+    "https://i.giphy.com/l0HlBO7eyXzSZkJri.gif",
+    "https://i.giphy.com/3o7TKSjRrfIPjeiVyM.gif",
+    "https://i.giphy.com/l0MYt5jPR6QX5pnqM.gif",
+    "https://i.giphy.com/26xBI73gWquCBBCDe.gif",
+    "https://i.giphy.com/3o6Zt481isNVuQI1l6.gif",
+    "https://i.giphy.com/l3q2K5jinAlChoCLS.gif",
+    "https://i.giphy.com/3oriO0OEd9QIDdllqo.gif",
+    "https://i.giphy.com/xT0xeJpnrWC4XWblEk.gif",
+    "https://i.giphy.com/l0HlNQ03J5JxX6lva.gif",
+    "https://i.giphy.com/26ufdipQqU2lhNA4g.gif",
+    "https://i.giphy.com/3o7TKTDn976rzVgky4.gif",
+    "https://i.giphy.com/26ufoLxIjQdmfPqJW.gif",
+    "https://i.giphy.com/l0HlRnAWXxn0MhKLK.gif",
+    "https://i.giphy.com/3o7TKtnuHOHHUjR38Y.gif",
+    "https://i.giphy.com/5VKbvrjxpVJCM.gif",
+    "https://i.giphy.com/xT0xeMA62E1XIlup68.gif",
+    "https://i.giphy.com/l0HlvtIPzPdt2usKs.gif",
+    "https://i.giphy.com/3o6ZtpxSZbQRRnwCKQ.gif",
+    "https://i.giphy.com/l0MYC0LajbaPoEADu.gif",
+    "https://i.giphy.com/3o7TKMt1VVNkHV2PaE.gif"
 ];
 
 // Function to get random item from array
